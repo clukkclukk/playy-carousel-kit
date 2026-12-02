@@ -1,0 +1,22 @@
+{
+  "name": "playy-carousel-kit",
+  "version": "1.0.0",
+  "description": "Renders Playy Hub carousel deck files to slides without a browser",
+  "main": "render.js",
+  "scripts": {
+    "render": "node render.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clukkclukk/playy-carousel-kit.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/clukkclukk/playy-carousel-kit/issues"
+  },
+  "homepage": "https://github.com/clukkclukk/playy-carousel-kit#readme",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  },
+  "private": true
+}
