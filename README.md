@@ -31,3 +31,15 @@ node tk.js spec.json out/ [face.jpg]
 If the Hub's drawing code changes, copy the block between `/* ----- drawing helpers ----- */` and `/* ----- deck model ----- */` from the Hub into `hubdraw.js`.
 
 Nothing private goes in this repo: no keys, no customer data, no captions written for real people.
+
+## FAY (Find A Yacht) carousels
+
+```
+pip install pillow
+curl -sL -o p.zip "https://drive.google.com/uc?export=download&id=1WKQP4AjOB5EiyOEBinbMpbgN6U4nr6SC" && unzip -q p.zip -d fay_photos
+python3 fay/make_deck.py --boat vio --style lux --angle experience --photos fay_photos --out out/
+```
+
+- `fay/boats.json`: the 9 charter boats with the public "from" prices, guests and facts from findayacht.com. All slide copy is built from this file, so nothing is invented. Update it when the site changes.
+- `--style`: `lux` (dark, gold serif) or `party` (bright, pink). `--angle`: `experience`, `price` or `occasion` hook family.
+- Photos are not in this repo: they live in a link-shared zip on Google Drive (the URL above).

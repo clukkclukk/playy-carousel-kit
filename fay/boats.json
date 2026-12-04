@@ -1,0 +1,303 @@
+{
+ "_source": "findayacht.com charter page (theme snippet page-charter-content), 4 Dec 2026. Prices are FAY's public 'from' prices per hour. Update here when the site changes.",
+ "boats": [
+  {
+   "slug": "nero",
+   "name": "Lamborghini Nero",
+   "keyword": "NERO",
+   "ft": 63,
+   "guests": 12,
+   "from": 9500,
+   "base": "Dubai Harbour",
+   "type": "supercar on water",
+   "photos": [
+    5,
+    4,
+    3,
+    2,
+    6
+   ],
+   "facts": [
+    "4,000 hp, numbered 1 of 63",
+    "Built by Tecnomar for Lamborghini",
+    "Drinks allowed on board"
+   ],
+   "hooks": {
+    "experience": [
+     "The Lamborghini of the sea.",
+     "Only 63 of these exist."
+    ],
+    "price": [
+     "A Lamborghini yacht from AED 9,500 an hour."
+    ],
+    "occasion": [
+     "The birthday flex nobody forgets."
+    ]
+   }
+  },
+  {
+   "slug": "behike",
+   "name": "Behike",
+   "keyword": "BEHIKE",
+   "ft": 141,
+   "guests": 50,
+   "from": 12000,
+   "base": "Dubai Harbour",
+   "type": "superyacht",
+   "photos": [
+    7,
+    1,
+    3,
+    4,
+    2
+   ],
+   "facts": [
+    "Sky lounge with sea views on every side",
+    "Sun deck made for long lunches",
+    "Room to spread out, not squeeze in"
+   ],
+   "hooks": {
+    "experience": [
+     "A 141 ft superyacht. Your guest list."
+    ],
+    "price": [
+     "A superyacht from AED 12,000 an hour."
+    ],
+    "occasion": [
+     "The company party they'll talk about all year."
+    ]
+   }
+  },
+  {
+   "slug": "deemas",
+   "name": "Deemas",
+   "keyword": "DEEMAS",
+   "ft": 125,
+   "guests": 150,
+   "from": 4000,
+   "base": "Dubai Harbour",
+   "type": "party yacht",
+   "photos": [
+    1,
+    5,
+    6,
+    3,
+    4
+   ],
+   "facts": [
+    "Top deck bar and DJ booth",
+    "Shaded canopies plus an indoor lounge",
+    "4 hour minimum, built for big nights"
+   ],
+   "hooks": {
+    "experience": [
+     "150 guests. One yacht."
+    ],
+    "price": [
+     "Room for 150 from AED 4,000 an hour."
+    ],
+    "occasion": [
+     "Your whole company on one boat."
+    ]
+   }
+  },
+  {
+   "slug": "amsca-92",
+   "name": "Amsca 92",
+   "keyword": "AMSCA",
+   "ft": 92,
+   "guests": 45,
+   "from": 2950,
+   "base": "Dubai Harbour",
+   "type": "flybridge yacht",
+   "photos": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "facts": [
+    "Big flybridge for sunset",
+    "Indoor salon for the evening",
+    "Space for the whole group"
+   ],
+   "hooks": {
+    "experience": [
+     "45 friends, 92 feet, one sunset."
+    ],
+    "price": [
+     "92 ft for 45 guests from AED 2,950 an hour."
+    ],
+    "occasion": [
+     "The birthday that needs a bigger boat."
+    ]
+   }
+  },
+  {
+   "slug": "elara",
+   "name": "Elara",
+   "keyword": "ELARA",
+   "ft": 82,
+   "guests": 30,
+   "from": 1850,
+   "base": "Dubai Marina",
+   "type": "motor yacht",
+   "photos": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "facts": [
+    "Shaded aft deck for long afternoons",
+    "Bright indoor salon",
+    "Flybridge seating up top"
+   ],
+   "hooks": {
+    "experience": [
+     "Thirty guests. One yacht."
+    ],
+    "price": [
+     "82 ft from AED 1,850 an hour."
+    ],
+    "occasion": [
+     "Sunset with your 30 favourite people."
+    ]
+   }
+  },
+  {
+   "slug": "vio",
+   "name": "Vio",
+   "keyword": "VIO",
+   "ft": 75,
+   "guests": 30,
+   "from": 1850,
+   "base": "Dubai Marina",
+   "type": "modern yacht",
+   "photos": [
+    4,
+    6,
+    5,
+    7,
+    8
+   ],
+   "facts": [
+    "Modern indoor lounge",
+    "Dining table for the whole group",
+    "Sun deck at the front"
+   ],
+   "hooks": {
+    "experience": [
+     "30 friends. One yacht."
+    ],
+    "price": [
+     "75 ft for 30 guests from AED 1,850 an hour."
+    ],
+    "occasion": [
+     "Your group chat, on the water."
+    ]
+   }
+  },
+  {
+   "slug": "iris",
+   "name": "Iris",
+   "keyword": "IRIS",
+   "ft": 62,
+   "guests": 25,
+   "from": 1300,
+   "base": "Dubai Marina",
+   "type": "flybridge yacht",
+   "photos": [
+    4,
+    6,
+    5,
+    7,
+    3
+   ],
+   "facts": [
+    "Flybridge with marina views",
+    "Indoor salon and galley",
+    "Easy for birthdays and family days"
+   ],
+   "hooks": {
+    "experience": [
+     "25 guests. Dubai Marina. Sunset."
+    ],
+    "price": [
+     "A private yacht for 25 from AED 1,300 an hour."
+    ],
+    "occasion": [
+     "The easiest birthday you'll ever plan."
+    ]
+   }
+  },
+  {
+   "slug": "blessed",
+   "name": "Blessed",
+   "keyword": "BLESSED",
+   "ft": 50,
+   "guests": 12,
+   "from": 1050,
+   "base": "Dubai Marina",
+   "type": "flybridge yacht",
+   "photos": [
+    2,
+    1,
+    4,
+    5,
+    7
+   ],
+   "facts": [
+    "Sun deck up top",
+    "Shaded seating at the back",
+    "Just right for a small group"
+   ],
+   "hooks": {
+    "experience": [
+     "12 friends. Your own yacht."
+    ],
+    "price": [
+     "Your own yacht from AED 1,050 an hour."
+    ],
+    "occasion": [
+     "Date night, but make it a yacht."
+    ]
+   }
+  },
+  {
+   "slug": "misty",
+   "name": "Misty",
+   "keyword": "MISTY",
+   "ft": 50,
+   "guests": 12,
+   "from": 1050,
+   "base": "Dubai Marina",
+   "type": "flybridge yacht",
+   "photos": [
+    1,
+    2,
+    4,
+    6,
+    3
+   ],
+   "facts": [
+    "Shaded deck and indoor lounge",
+    "Flybridge for the skyline view",
+    "Just right for a small group"
+   ],
+   "hooks": {
+    "experience": [
+     "Small group. Big view."
+    ],
+    "price": [
+     "A private yacht from AED 1,050 an hour."
+    ],
+    "occasion": [
+     "Proposal planned. Yacht sorted."
+    ]
+   }
+  }
+ ]
+}
