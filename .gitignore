@@ -1,2 +1,13 @@
 node_modules/
 out/
+
+# Pipeline run folders and downloaded media: never commit these (rights: footage must not be published here)
+lib/
+work/
+fay_photos/
+playy-carousel-kit-main/
+*.zip
+*.mp4
+*.mov
+*.m4v
+*.webm
