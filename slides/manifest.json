@@ -1,0 +1,13 @@
+{
+  "name": "direct-or-broker",
+  "hook": "Book a Dubai yacht direct or with a broker?",
+  "face": false,
+  "files": [
+    "/home/claude/playy-carousel-kit/slides/01.jpg",
+    "/home/claude/playy-carousel-kit/slides/02.jpg",
+    "/home/claude/playy-carousel-kit/slides/03.jpg",
+    "/home/claude/playy-carousel-kit/slides/04.jpg",
+    "/home/claude/playy-carousel-kit/slides/05.jpg",
+    "/home/claude/playy-carousel-kit/slides/06.jpg"
+  ]
+}
